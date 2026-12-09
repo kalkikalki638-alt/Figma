@@ -139,7 +139,7 @@ the sports events
 </html>
 ```
 ## OUTPUT:
-![alt text](<../Include/Screenshot 2026-12-09 235055.png>)
+![alt text](<../../Lib/site-packages/Screenshot 2026-12-09 235055.png>)
 
 
 ## RESULT:
