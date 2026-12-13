@@ -139,7 +139,8 @@ the sports events
 </html>
 ```
 ## OUTPUT:
-![alt text](<../../Lib/site-packages/Screenshot 2026-12-09 235055.png>)
+<img width="1128" height="527" alt="Screenshot 2026-12-09 235055" src="https://github.com/user-attachments/assets/19a1984f-e34b-4770-a3c0-0fb1dc0a5717" />
+
 
 
 ## RESULT:
